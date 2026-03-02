@@ -1,0 +1,63 @@
+{
+  "timestamp": "20251203_015312",
+  "total_people_detected": 3,
+  "all_people": [
+    {
+      "person_id": 1,
+      "bbox_2d": [
+        407,
+        328,
+        637,
+        786
+      ],
+      "confidence": "high",
+      "description": "person playing badminton",
+      "interest_score": 8
+    },
+    {
+      "person_id": 2,
+      "bbox_2d": [
+        385,
+        323,
+        442,
+        542
+      ],
+      "confidence": "high",
+      "description": "person playing badminton",
+      "interest_score": 0.0
+    },
+    {
+      "person_id": 3,
+      "bbox_2d": [
+        1007,
+        317,
+        1072,
+        490
+      ],
+      "confidence": "high",
+      "description": "person wearing a mask at backcourt",
+      "interest_score": 0.0
+    }
+  ],
+  "selected_person": {
+    "person_id": 1,
+    "description": "person playing badminton",
+    "interest_score": 8
+  },
+  "detailed_analysis": {
+    "description": "The image shows a person engaged in an indoor activity, presumably playing badminton, given the shuttlecock in their hand and the net across the court. The photograph is cropped at the top, so the person's head is not fully visible, which limits the detail on facial features and hair.\n\n### **Physical Appearance:**\n- **Gender and Approximate Age:** Based on the visible clothing and posture, it seems the person is likely male. The build suggests an adult of young adult to middle-aged age, possibly between 20-40 years old, but this is a rough estimate. \n- **Facial Features:** The image does not reveal any facial features.\n- **Hair Style and Color:** The visible part of the head suggests short hair, but the color and exact style of the hair cannot be determined.\n- **Build and Posture:** The individual has an average build. Their posture is dynamic and suggests they are in motion. The body is slightly bent forward with arms raised, indicating preparation for a forehand shot in badminton. The legs are slightly apart, offering a stable stance.\n\n### **Clothing and Accessories:**\n- **Detailed Description of Clothing Items:** The person is wearing a light-colored long-sleeve shirt and dark pants.\n- **Colors and Patterns:** The shirt appears off-white or light beige, and the pants are black. No patterns are visible on the clothing.\n- **Accessories:** No accessories like jewelry, bags, or glasses are visible.\n\n### **Activity and Context:**\n- **What is the Person Doing?** The person appears to be playing badminton. They are holding a shuttlecock and racket, ready to hit the shuttlecock.\n- **Their Expression and Body Language:** The expression cannot be seen, but the body language suggests focus and engagement. The body is positioned to perform a badminton stroke. \n- **Relationship to Surroundings:** The person is positioned within an indoor badminton court, standing behind the baseline, ready to receive a shuttlecock. The court’s marking lines are visible, and a badminton net separates this area from the opposing side.\n\n### **Notable Characteristics:**\n- **Any Distinctive Features:** The person's attire is plain, with no distinctive features. The activity and posture are the primary focus.\n- **Overall Impression:** The individual seems to be an amateur or a casual player preparing to return a shot in badminton.\n\n### **Structured Attributes in JSON Format:**\n```json\n{\n    \"gender\": \"male\",\n    \"age_range\": \"young_adult\",\n    \"clothing_colors\": [\"light beige/off-white\", \"black\"],\n    \"activity\": \"playing badminton\",\n    \"notable_features\": [\"playing badminton\", \"ready forehand posture\"]\n}\n```",
+    "attributes": {
+      "gender": "male",
+      "age_range": "young_adult",
+      "clothing_colors": [
+        "light beige/off-white",
+        "black"
+      ],
+      "activity": "playing badminton",
+      "notable_features": [
+        "playing badminton",
+        "ready forehand posture"
+      ]
+    }
+  }
+}

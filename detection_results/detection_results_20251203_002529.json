@@ -1,0 +1,210 @@
+{
+  "detection_results": [
+    {
+      "stage": "initial",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            404,
+            330,
+            641,
+            785
+          ],
+          "label": "etailed player"
+        },
+        {
+          "bbox_2d": [
+            382,
+            324,
+            444,
+            543
+          ],
+          "label": "small child player"
+        },
+        {
+          "bbox_2d": [
+            1006,
+            317,
+            1068,
+            488
+          ],
+          "label": "person on side of court"
+        },
+        {
+          "bbox_2d": [
+            779,
+            336,
+            887,
+            569
+          ],
+          "label": "net on the court"
+        },
+        {
+          "bbox_2d": [
+            0,
+            323,
+            1028,
+            484
+          ],
+          "label": "extended net"
+        },
+        {
+          "bbox_2d": [
+            908,
+            511,
+            998,
+            558
+          ],
+          "label": "item on floor"
+        }
+      ],
+      "image_path": "/home/mzm/code/mcp_proj/source/demo.jpg",
+      "timestamp": "2025-12-03T00:24:08.260723"
+    },
+    {
+      "stage": "zoomed_0",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            9,
+            7,
+            149,
+            358
+          ],
+          "label": "detailed object_name"
+        }
+      ],
+      "image_path": "cropped_region_0",
+      "timestamp": "2025-12-03T00:24:26.996832"
+    },
+    {
+      "stage": "zoomed_1",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            10,
+            24,
+            222,
+            436
+          ],
+          "label": "small child player"
+        }
+      ],
+      "image_path": "cropped_region_1",
+      "timestamp": "2025-12-03T00:24:29.664254"
+    },
+    {
+      "stage": "zoomed_2",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            105,
+            111,
+            216,
+            403
+          ],
+          "label": "person on side of court"
+        },
+        {
+          "bbox_2d": [
+            0,
+            0,
+            246,
+            124
+          ],
+          "label": "text within image"
+        }
+      ],
+      "image_path": "cropped_region_2",
+      "timestamp": "2025-12-03T00:24:34.120066"
+    },
+    {
+      "stage": "zoomed_3",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            0,
+            0,
+            1000,
+            400
+          ],
+          "label": "net on the court"
+        },
+        {
+          "bbox_2d": [
+            35,
+            35,
+            45,
+            52
+          ],
+          "label": "net post"
+        },
+        {
+          "bbox_2d": [
+            12,
+            187,
+            992,
+            1000
+          ],
+          "label": "court lines"
+        }
+      ],
+      "image_path": "cropped_region_3",
+      "timestamp": "2025-12-03T00:25:09.485984"
+    },
+    {
+      "stage": "zoomed_4",
+      "bbox_data": [
+        {
+          "bbox_2d": [
+            354,
+            32,
+            441,
+            254
+          ],
+          "label": "partially visible person with black pants"
+        },
+        {
+          "bbox_2d": [
+            304,
+            31,
+            336,
+            71
+          ],
+          "label": "ankle and foot of additional person"
+        },
+        {
+          "bbox_2d": [
+            591,
+            67,
+            669,
+            84
+          ],
+          "label": "beige badminton racket"
+        },
+        {
+          "bbox_2d": [
+            691,
+            44,
+            757,
+            76
+          ],
+          "label": "black bag or object near the net"
+        },
+        {
+          "bbox_2d": [
+            594,
+            32,
+            629,
+            39
+          ],
+          "label": "text 'extended net'"
+        }
+      ],
+      "image_path": "cropped_region_4",
+      "timestamp": "2025-12-03T00:25:24.072840"
+    }
+  ],
+  "zoom_operations": 5,
+  "visualizations": 1
+}
